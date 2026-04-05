@@ -1,0 +1,8 @@
+# XAMPP/PHP CRM
+/vendor
+/config.php
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+.env
